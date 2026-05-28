@@ -1,5 +1,5 @@
-<div id="header" align="center">
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbm84Y2hodXAwNzgzNmN4b3YzNTU3YXoza2o3b2NmZ3lveGhwN3AzaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/S9d8XB557e8phGLBVS/giphy.gif" width="100"/>
+<div id="header" align="left">
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbm84Y2hodXAwNzgzNmN4b3YzNTU3YXoza2o3b2NmZ3lveGhwN3AzaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/S9d8XB557e8phGLBVS/giphy.gif" width="200"/>
 </div>
 
 # Hi there, I'm Denis 👋
